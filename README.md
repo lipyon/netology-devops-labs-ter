@@ -11,3 +11,6 @@
 <img width="975" height="72" alt="image" src="https://github.com/user-attachments/assets/6f6a3438-5667-4c37-bfe1-f6e8d5cf0ef0" />
 
 <img width="920" height="352" alt="image" src="https://github.com/user-attachments/assets/b3bd38ca-d198-4e5c-96c0-6e8b60121790" />
+
+<img width="265" height="60" alt="image" src="https://github.com/user-attachments/assets/3c454d6f-4b94-4472-87f5-be09c72555d2" />
+Параметр keep_locally = true указывает Terraform не удалять Docker образ при выполнении terraform destroy.
